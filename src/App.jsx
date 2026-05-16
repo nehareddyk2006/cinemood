@@ -84,7 +84,7 @@ export default function App() {
                 "Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif",
             }}
           >
-            CINEMAMOOD
+            CINEMOOD
           </h1>
 
           <p
@@ -98,7 +98,7 @@ export default function App() {
               fontFamily: "'Comic Sans MS', cursive",
             }}
           >
-            your toxic trait has a watchlist 🎞
+            your toxic trait has a watchlist
           </p>
 
         </motion.div>

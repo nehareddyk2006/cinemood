@@ -91,7 +91,7 @@ export default function GetStarted() {
       <div className="absolute top-0 left-0 z-50 w-full flex justify-between items-center px-8 md:px-16 py-8">
 
         <h1 className="text-yellow-400 uppercase tracking-[0.3em] text-sm">
-          CINEMAMOOD
+          CINEMOOD
         </h1>
 
         <p className="text-yellow-300/70 uppercase tracking-[0.2em] text-xs">

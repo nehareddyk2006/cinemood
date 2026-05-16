@@ -175,7 +175,7 @@ export default function Concierge() {
     setLoading(true)
 
     const prompt = `
-You are CINEMAMOOD,
+You are CINEMOOD,
 an emotionally intelligent cinematic concierge.
 
 The user's emotional state:
@@ -315,7 +315,7 @@ Return ONLY titles separated by commas.
       <div className="relative z-30 flex justify-between items-center px-8 md:px-16 py-8">
 
         <h1 className="text-yellow-400 uppercase tracking-[0.3em] text-sm">
-          CINEMAMOOD
+          CINEMOOD
         </h1>
 
         <div className="text-yellow-400 text-sm">
